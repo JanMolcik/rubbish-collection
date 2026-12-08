@@ -1,0 +1,511 @@
+{
+  "municipality": "Lípa",
+  "region": "Zlínský kraj",
+  "year": 2027,
+  "sourceFile": "Lípa.pdf",
+  "generatedAt": "2026-12-08T14:10:00.000Z",
+  "parserVersion": "1.0.0",
+  "categories": [
+    {
+      "id": "komunalni-odpad",
+      "name": "Komunální odpad",
+      "color": "#7f8a96"
+    },
+    {
+      "id": "plasty",
+      "name": "Plasty",
+      "color": "#f0c94a"
+    },
+    {
+      "id": "papir",
+      "name": "Papír",
+      "color": "#79b3ff"
+    },
+    {
+      "id": "sklo",
+      "name": "Sklo",
+      "color": "#6bdc88"
+    },
+    {
+      "id": "kovy",
+      "name": "Kovové obaly",
+      "color": "#d0d6de"
+    },
+    {
+      "id": "oleje",
+      "name": "Jedlé oleje a tuky",
+      "color": "#d08d74"
+    },
+    {
+      "id": "nebezpecny-odpad",
+      "name": "Nebezpečný odpad",
+      "color": "#d490d4"
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-04",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-02-01",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-02-09",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-02-15",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-02-19",
+      "categories": [
+        "papir"
+      ]
+    },
+    {
+      "date": "2027-02-25",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-03-01",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-03-25",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-03-30",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-04-06",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-04-08",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-04-12",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-04-16",
+      "categories": [
+        "papir"
+      ]
+    },
+    {
+      "date": "2027-04-22",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-04-26",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-05-04",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-05-06",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-05-10",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-05-20",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-05-24",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-06-01",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-06-03",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-06-07",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-06-09",
+      "categories": [
+        "nebezpecny-odpad"
+      ]
+    },
+    {
+      "date": "2027-06-11",
+      "categories": [
+        "papir"
+      ]
+    },
+    {
+      "date": "2027-06-17",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-06-21",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-06-29",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-07-01",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-07-05",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-07-15",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-07-19",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-07-27",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-07-29",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-08-02",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-08-06",
+      "categories": [
+        "papir"
+      ]
+    },
+    {
+      "date": "2027-08-12",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-08-16",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-08-24",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-08-26",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-08-30",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-09-09",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-09-13",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-09-21",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-09-23",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-09-27",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-10-01",
+      "categories": [
+        "papir"
+      ]
+    },
+    {
+      "date": "2027-10-07",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-10-11",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-10-19",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-10-21",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-10-25",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-11-04",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-11-08",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-11-16",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-11-18",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-11-22",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-11-24",
+      "categories": [
+        "nebezpecny-odpad"
+      ]
+    },
+    {
+      "date": "2027-11-26",
+      "categories": [
+        "papir"
+      ]
+    },
+    {
+      "date": "2027-12-02",
+      "categories": [
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-12-06",
+      "categories": [
+        "komunalni-odpad"
+      ]
+    },
+    {
+      "date": "2027-12-14",
+      "categories": [
+        "oleje"
+      ]
+    },
+    {
+      "date": "2027-12-16",
+      "categories": [
+        "plasty",
+        "sklo"
+      ]
+    },
+    {
+      "date": "2027-12-20",
+      "categories": [
+        "komunalni-odpad",
+        "kovy"
+      ]
+    },
+    {
+      "date": "2027-12-30",
+      "categories": [
+        "sklo"
+      ]
+    }
+  ]
+}

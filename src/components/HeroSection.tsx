@@ -17,7 +17,7 @@ function PickupBadges({
         const color = resolveCategoryColor(category);
 
         return (
-          <span key={category.id} className={styles.heroBadge} style={{ color }}>
+          <span key={category.id} className={styles.heroBadge}>
             <span className={styles.heroBadgeDot} style={{ backgroundColor: color }} />
             {categoryLabel(category)}
           </span>
@@ -82,9 +82,7 @@ export function HeroSection({
         <>
           <div className={styles.heroBody}>
             <div>
-              <p className={styles.heroLead}>{heroData.leadText}</p>
-              <p className={styles.heroDate}>{format(heroData.displayDate, "d. MMMM yyyy", { locale: cs })}</p>
-              <p className={styles.heroWeekday}>{format(heroData.displayDate, "EEEE", { locale: cs })}</p>
+              <p className={styles.heroLead}>{format(heroData.displayDate, "EEEE d. MMMM", { locale: cs })}</p>
             </div>
 
             {pickup && pickup.daysUntil >= 0 && (
@@ -97,7 +95,6 @@ export function HeroSection({
 
           {pickup && (
             <div className={styles.heroTypes}>
-              <p className={styles.heroTypesLabel}>Typ svozu</p>
               <PickupBadges pickup={pickup} resolveCategoryColor={resolveCategoryColor} />
             </div>
           )}
@@ -118,7 +115,7 @@ export function HeroSection({
           )}
         </>
       ) : (
-        <p className={styles.heroEmpty}>Pro tento rok zatím nejsou nahraná data.</p>
+        <p className={styles.heroEmpty}>V tomto ročním harmonogramu už není žádný další svoz.</p>
       )}
     </section>
   );

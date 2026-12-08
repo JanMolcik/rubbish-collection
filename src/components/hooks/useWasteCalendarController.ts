@@ -58,28 +58,14 @@ export function useWasteCalendarController(
   const config = useWasteCalendarConfig();
   const forcedTheme = options?.forcedTheme ?? null;
   const [view, setView] = useState<ViewMode>(options?.initialView ?? "month");
-  const [theme, setTheme] = useState<ThemeMode>(() => {
-    if (forcedTheme) {
-      return forcedTheme;
-    }
-
-    const storedTheme = readStoredTheme(config.themeStorageKey);
-
-    if (storedTheme) {
-      return storedTheme;
-    }
-
-    if (typeof window === "undefined") {
-      return "light";
-    }
-
-    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-  });
-  const [selectedDate, setSelectedDate] = useState<Date>(startOfDay(new Date()));
-  const [cursorDate, setCursorDate] = useState<Date>(startOfDay(new Date()));
+  const [preferredTheme, setPreferredTheme] = useState<ThemeMode>("light");
+  const theme = forcedTheme ?? preferredTheme;
+  // The prerender and the first client render must agree even months after a build.
+  const initialDate = () => new Date(data.year, 0, 1);
+  const [today, setToday] = useState<Date>(initialDate);
+  const [selectedDate, setSelectedDate] = useState<Date>(initialDate);
+  const [cursorDate, setCursorDate] = useState<Date>(initialDate);
   const [hasExplicitSelection, setHasExplicitSelection] = useState(false);
-
-  const today = useMemo(() => startOfDay(new Date()), []);
 
   const categoryIndex = useMemo(
     () => new Map(data.categories.map((category) => [category.id, category])),
@@ -109,26 +95,33 @@ export function useWasteCalendarController(
   );
 
   useEffect(() => {
-    document.documentElement.dataset.theme = theme;
+    if (forcedTheme) return;
+    const stored = readStoredTheme(config.themeStorageKey);
+    const preferred = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    queueMicrotask(() => setPreferredTheme(stored ?? preferred));
+  }, [config.themeStorageKey, forcedTheme]);
 
-    if (!forcedTheme) {
-      window.localStorage.setItem(config.themeStorageKey, theme);
-    }
-  }, [config.themeStorageKey, forcedTheme, theme]);
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+  }, [theme]);
 
   useEffect(() => {
     const restoredDate = readStoredDate(config.selectedDateStorageKey, config.selectedDateMaxAgeHours);
 
-    if (!restoredDate) {
-      return;
-    }
+    const localToday = startOfDay(new Date());
+    const calendarDay = new Date(Math.min(
+      new Date(data.year, 11, 31).getTime(),
+      Math.max(new Date(data.year, 0, 1).getTime(), localToday.getTime()),
+    ));
+    const saved = restoredDate?.getFullYear() === data.year ? restoredDate : null;
 
     queueMicrotask(() => {
-      setSelectedDate(restoredDate);
-      setCursorDate(restoredDate);
-      setHasExplicitSelection(true);
+      setToday(localToday);
+      setSelectedDate(saved ?? calendarDay);
+      setCursorDate(saved ?? calendarDay);
+      setHasExplicitSelection(Boolean(saved));
     });
-  }, [config.selectedDateMaxAgeHours, config.selectedDateStorageKey]);
+  }, [config.selectedDateMaxAgeHours, config.selectedDateStorageKey, data.year]);
 
   const heroData = useMemo(() => {
     return buildHeroData({
@@ -246,8 +239,10 @@ export function useWasteCalendarController(
       return;
     }
 
-    setTheme((currentTheme) => (currentTheme === "light" ? "dark" : "light"));
-  }, [forcedTheme]);
+    const nextTheme = theme === "light" ? "dark" : "light";
+    setPreferredTheme(nextTheme);
+    window.localStorage.setItem(config.themeStorageKey, nextTheme);
+  }, [config.themeStorageKey, forcedTheme, theme]);
 
   return {
     view,

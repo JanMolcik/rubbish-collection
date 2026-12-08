@@ -17,7 +17,7 @@ export function TopBar({
   return (
     <header className={styles.topbar}>
       <p className={styles.topbarBrand} aria-label="Název aplikace">
-        LÍPA - SVOZ ODPADŮ
+        Obec Lípa
       </p>
       <div className={styles.topbarRight}>
         <span className={styles.topbarYear}>{year}</span>

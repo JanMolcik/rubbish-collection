@@ -1,7 +1,7 @@
 import { WasteCalendar, WasteCalendarConfigProvider } from "@/components";
 import type { AppFooterLink } from "@/components";
 import { wasteCalendarConfig } from "@/lib/waste-calendar-config";
-import { getWasteDataset } from "@/lib/waste-data";
+import { getFullWasteDataset, getWasteDataset } from "@/lib/waste-data";
 
 const FOOTER_COPYRIGHT_NAME = "Mgr. Jan Molčík";
 const FOOTER_LINKS: AppFooterLink[] = [
@@ -45,7 +45,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetJsonLd) }} />
       <WasteCalendarConfigProvider config={wasteCalendarConfig}>
-        <WasteCalendar data={dataset} footerCopyrightName={FOOTER_COPYRIGHT_NAME} footerLinks={FOOTER_LINKS} />
+        <WasteCalendar data={dataset} exportData={getFullWasteDataset()} footerCopyrightName={FOOTER_COPYRIGHT_NAME} footerLinks={FOOTER_LINKS} />
       </WasteCalendarConfigProvider>
     </>
   );

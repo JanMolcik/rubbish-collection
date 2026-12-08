@@ -44,7 +44,7 @@ export function MonthView({
               type="button"
               className={`${baseClass} ${isSelected ? styles.monthCellSelected : ""}`}
               onClick={() => onSelectDate(startOfDay(cell.date), cell.isCurrentMonth)}
-              aria-label={`Vybrat den ${format(cell.date, "d. MMMM yyyy", { locale: cs })}`}
+              aria-label={`Vybrat den ${format(cell.date, "d. MMMM yyyy", { locale: cs })}, ${cell.categories.map((category) => category.name).join(", ") || "bez svozu"}`}
               aria-pressed={isSelected}
               aria-current={cell.isToday ? "date" : undefined}
             >

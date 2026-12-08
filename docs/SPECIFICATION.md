@@ -24,7 +24,7 @@ Důvody:
 - nízká složitost pro požadovaný scope.
 
 ## 4. Architektura
-- `src/data/collections-2026.json`: zdrojový dataset verzovaný v repozitáři.
+- `src/data/collections-2027.json`: zdrojový dataset verzovaný v repozitáři.
 - `src/lib/waste-types.ts`: datové typy.
 - `src/lib/waste-data.ts`: načtení datasetu a výběr kategorií zobrazených domácnosti.
 - `src/components/WasteCalendar.tsx`: kompozice hero sekce a denního, týdenního a měsíčního kalendáře.
@@ -41,6 +41,7 @@ Dataset (`WasteDataset`) obsahuje:
 - `events[]`: `{ date: YYYY-MM-DD, categories: string[] }`.
 
 ## 7. UX/UI požadavky
+- Export do osobního kalendáře umožňuje vybrat jednotlivé druhy odpadu z úplného rozpisu obce. Každá dvojice data a vybrané kategorie tvoří samostatnou soukromou celodenní událost.
 - Hero sekce: nejbližší svoz + relativní text (dnes/zítra/den v týdnu).
 - Kalendář:
   - `Den`: detail jednoho dne,
@@ -67,5 +68,4 @@ Dataset (`WasteDataset`) obsahuje:
 ## 10. Budoucí rozšíření
 - Více obcí přes route segment (`/obec/[slug]`).
 - Admin stránka pro upload a validaci (s autentizací).
-- Export do `.ics` pro osobní kalendáře.
 - Push notifikace den před svozem.

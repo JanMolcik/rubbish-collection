@@ -1,4 +1,4 @@
-import rawData from "@/data/collections-2026.json";
+import rawData from "@/data/collections-2027.json";
 import { wasteCalendarConfig } from "@/lib/waste-calendar-config";
 import type { WasteCategory, WasteDataset } from "@/lib/waste-types";
 
@@ -46,6 +46,10 @@ const visibleDataset = filterVisibleWasteDataset(dataset);
 const categoryMap = new Map<string, WasteCategory>(
   visibleDataset.categories.map((category) => [category.id, category]),
 );
+
+export function getFullWasteDataset(): WasteDataset {
+  return dataset;
+}
 
 export function getWasteDataset(): WasteDataset {
   return visibleDataset;
