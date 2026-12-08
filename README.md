@@ -4,6 +4,7 @@ Webová aplikace pro přehled svozu odpadů v obci Lípa.
 
 - Hero sekce s nejbližším svozem (dnes/zítra/datum)
 - Kalendářové pohledy: den, týden, měsíc
+- Výběr ze sedmi druhů odpadu a stažení celodenních událostí ve formátu iCalendar (.ics) pro Google Kalendář, Apple Kalendář nebo Outlook
 - Verzovaný JSON dataset pro roční rozpis svozu
 
 ## Lokální spuštění

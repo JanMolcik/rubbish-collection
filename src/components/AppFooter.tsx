@@ -6,16 +6,15 @@ export type AppFooterLink = {
 };
 
 type AppFooterProps = {
+  year: number;
   copyrightName: string;
   links: AppFooterLink[];
 };
 
-export function AppFooter({ copyrightName, links }: AppFooterProps) {
-  const currentYear = new Date().getFullYear();
-
+export function AppFooter({ year, copyrightName, links }: AppFooterProps) {
   return (
     <footer className={styles.appFooter} aria-label="Informace o autorovi aplikace">
-      <p className={styles.appFooterText}>© {currentYear} {copyrightName}</p>
+      <p className={styles.appFooterText}>© {year} {copyrightName}</p>
       <nav className={styles.appFooterLinks} aria-label="Sociální a profesní odkazy">
         {links.map((link) => (
           <a
