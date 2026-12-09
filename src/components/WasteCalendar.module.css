@@ -1171,3 +1171,16 @@
 @media (prefers-reduced-motion: reduce) {
   .shell *, .shell *::before, .shell *::after { transition-duration: 0s; animation-duration: 0s; }
 }
+
+.decemberNotice {
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--border);
+  border-inline-start: .3rem solid var(--primary);
+  border-radius: .65rem;
+  background: var(--bg-card);
+  color: var(--text);
+}
+.decemberNotice h2 { margin: 0; font-size: 1.15rem; }
+.decemberNotice p { margin: .45rem 0; }
+.decemberNotice a { color: var(--primary); text-decoration: underline; }
