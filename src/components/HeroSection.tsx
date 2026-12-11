@@ -92,8 +92,8 @@ export function HeroSection({
       {showDecemberNotice && (
         <aside className={styles.decemberNotice} aria-labelledby="december-pickups">
           <h2 id="december-pickups">Svoz v prosinci 2026</h2>
-          <p>Ve čtvrtek <strong>17. prosince</strong> se svážejí plasty a v pondělí <strong>21. prosince</strong> směsný komunální odpad.</p>
-          <a href="https://www.obeclipa.cz/e_download.php?file=/data/editor/291cs_3.pdf&original=Kopie+-+L%C3%ADpa.pdf">Rozpis svozu obce Lípa pro rok 2026 (PDF)</a>
+          <p>Ve čtvrtek <strong>17. prosince</strong> se svážejí plasty, v pondělí <strong>21. prosince</strong> směsný komunální odpad a v pátek <strong>25. prosince</strong> papír (modré pytle).</p>
+          <a href="https://www.obeclipa.cz/evt_file.php?file=5590#page=2">Lipský zpravodaj – termíny svozu (PDF, strana 2)</a>
         </aside>
       )}
       <section className={styles.hero} aria-labelledby="pickup-summary-heading">
